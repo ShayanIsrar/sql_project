@@ -1,0 +1,21 @@
+# DBeaver workspace files
+.dbeaver/
+Bookmarks/
+Diagrams/
+Scripts/
+images/
+
+# Project files
+.project
+
+# Ignore all images
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Keep only specific SQL files (ignore others)
+*.sql
+!1_customer_segmentation.sql
+!2_cohort_analysis.sql
+!3_retention_analysis.sql
