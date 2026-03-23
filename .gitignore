@@ -3,16 +3,10 @@
 Bookmarks/
 Diagrams/
 Scripts/
-images/
 
 # Project files
 .project
 
-# Ignore all images
-*.png
-*.jpg
-*.jpeg
-*.gif
 
 # Keep only specific SQL files (ignore others)
 *.sql
